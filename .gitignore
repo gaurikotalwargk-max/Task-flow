@@ -1,0 +1,20 @@
+# Build output
+build/
+vcpkg_installed/
+CMakeUserPresets.json
+compile_commands.json
+
+# Dependencies
+node_modules/
+
+# Machine-local settings (keep app.env.example in the repo)
+# config/app.env
+
+# Editor / OS
+.vscode/*.log
+.DS_Store
+Thumbs.db
+
+# Tooling output
+.taste-skill/
+shots/

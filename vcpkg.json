@@ -1,0 +1,9 @@
+{
+  "name": "quickdrop",
+  "version-string": "0.1.0",
+  "description": "Quick Drop — real-time cross-device text sharing",
+  "dependencies": [
+    "crow",
+    "libmysql"
+  ]
+}
